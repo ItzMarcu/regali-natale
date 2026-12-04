@@ -1,4 +1,5 @@
 
+// Aggiungere ogetto regalo per vederlo online 
 const regaliData = {
     "regali": [
         {
