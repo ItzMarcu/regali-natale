@@ -11,6 +11,11 @@ const regaliData = {
             "name": "Tastiera meccanica",
             "image": "assets/tastiera.avif",
             "url": "https://www.amazon.it/Dierya-DK68-Interruttore-Double-Shot-Compatibile/dp/B0FD7GCJP8/ref=sr_1_22?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&s=electronics&sr=1-22"
+        },
+        {
+            "name": "Lattafa Khamrah",
+            "image": "assets/lattafa.avif",
+            "url": "https://www.amazon.it/Khamrah-Eau-Parfum-uomo-100/dp/B0BLGJHQLJ/ref=sr_1_1?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-1"
         }
     ]
 }
