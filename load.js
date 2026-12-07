@@ -27,8 +27,8 @@ document.addEventListener('DOMContentLoaded', () => {
         child.classList.add('regalo');
         child.innerHTML = `
             <p>${load.name}</p>
-            <img src="${load.image}">
-            <a href="${load.url}">Scegli me</a>
+            <img src="${load.image}" alt="${load.name}">
+            <a href="${load.url}" target="_blank" rel="noopener noreferrer">Scegli me</a>
         `;
 
         container.appendChild(child);
