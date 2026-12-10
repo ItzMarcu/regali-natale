@@ -21,6 +21,11 @@ const regaliData = {
             "name": "Mouse Ergonomico",
             "image": "assets/mouse.avif",
             "url": "https://www.amazon.it/Logitech-Verticale-Ergonomico-Multi-Dispositivo-Bluetooth/dp/B07FNHV4MW/ref=sr_1_24?sr=8-24"
+        },
+        {
+            "name": "shaker",
+            "image": "assets/shaker.avif",
+            "url": "https://www.amazon.it/apolliner-millilitri750-professionale-Resistente-Raffinato/dp/B09YKLHR66/ref=sr_1_20?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-20"
         }
     ]
 }
